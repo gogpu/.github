@@ -233,7 +233,7 @@ All modules require **Go 1.27 or newer** — the ecosystem moved to Go 1.27 in D
 |:------|:----------|:------:|:------------|
 | Foundation | **gputypes** | ✅ v0.9.3 | WebGPU types shared across the ecosystem (the webgpu.h types and members) |
 | Foundation | **naga** | ✅ v0.22.9 | WGSL and GLSL (preview) → SPIR-V, MSL, GLSL, HLSL + DXIL shader compiler, ~533K LOC |
-| GPU Core | **wgpu** | ✅ v0.35.10 | Triple-backend: Pure Go (Vulkan/Metal/DX12/GLES/Software), Rust FFI, Browser WASM; three public packages (root, thin `hal`, `wgputest`); adapter enumeration and hardware identity (UUID/PCI/LUID), ~403K LOC |
+| GPU Core | **wgpu** | ✅ v0.35.11 | Triple-backend: Pure Go (Vulkan/Metal/DX12/GLES/Software), Rust FFI, Browser WASM; three public packages (root, thin `hal`, `wgputest`); adapter enumeration and hardware identity (UUID/PCI/LUID), ~403K LOC |
 | GPU Core | **galloc** | ✅ v0.2.1 | O(1) offset allocator (TLSF-inspired, 256 bins, zero heap allocs) |
 | GPU Core | **gpucontext** | ✅ v0.32.3 | Shared interfaces — DeviceProvider, SurfaceCompositor, DamageSource |
 | Framework | **gogpu** | ✅ v0.56.2 | Graphics framework, windowing, compositor, native printing, ~125K LOC |
