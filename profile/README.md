@@ -236,7 +236,7 @@ All modules require **Go 1.27 or newer** — the ecosystem moved to Go 1.27 in D
 | GPU Core | **wgpu** | ✅ v0.35.12 | Triple-backend: Pure Go (Vulkan/Metal/DX12/GLES/Software), Rust FFI, Browser WASM; three public packages (root, thin `hal`, `wgputest`); adapter enumeration and hardware identity (UUID/PCI/LUID), ~403K LOC |
 | GPU Core | **galloc** | ✅ v0.2.1 | O(1) offset allocator (TLSF-inspired, 256 bins, zero heap allocs) |
 | GPU Core | **gpucontext** | ✅ v0.32.3 | Shared interfaces — DeviceProvider, SurfaceCompositor, DamageSource |
-| Framework | **gogpu** | ✅ v0.56.3 | Graphics framework, windowing, compositor, native printing, ~128K LOC |
+| Framework | **gogpu** | ✅ v0.56.4 | Graphics framework, windowing, compositor, native printing, ~128K LOC |
 | Graphics | **gg** | ✅ v0.52.11 | 2D graphics, 5-engine rasterizer, GPU acceleration, recording, ggcanvas, ~302K LOC |
 | Graphics | **g3d** | ✅ v0.1.13 | Pure Go 3D rendering — scene graph, PBR materials, forward renderer, ~16K LOC |
 | Graphics | **gg-pdf** | ✅ v0.2.2 | PDF export backend for gg |
