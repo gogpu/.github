@@ -197,8 +197,13 @@ func main() {
 
 ## Built with GoGPU
 
-Real applications built by others on the GoGPU stack.
+Real applications and games built by others on the GoGPU stack.
 
+- **[goro](https://github.com/kivutar/goro)** — an open Ragnarok Online client recreated in Go on GoGPU: the
+  window and presentation path use wgpu (Vulkan, Wayland), the UI is built with `gogpu/ui`, and desktop builds
+  stay CGO-free. MIT.
+- **[Ironwail-Go](https://github.com/darkliquid/ironwail-go)** — a port of the Ironwail Quake engine from C to
+  pure Go (`CGO_ENABLED=0`) on a GoGPU renderer, with desktop and WebAssembly builds. GPL-2.0.
 - **[Lens](https://github.com/Pairti-Pty-Ltd/lens)** — a project-based Markdown editor for Git projects on macOS,
   written in Go and drawn with GoGPU (ui, gg, wgpu, gogpu). [Pairti Pty Ltd](https://pairti.com.au) ships it under
   the MIT licence as a signed, notarised Homebrew cask, with Typst PDF preview and export, Pandoc Word export, a
