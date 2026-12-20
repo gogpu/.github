@@ -255,7 +255,7 @@ All modules require **Go 1.27 or newer** — the ecosystem moved to Go 1.27 in D
 | GPU Core | **gpucontext** | ✅ v0.32.3 | Shared interfaces — DeviceProvider, SurfaceCompositor, DamageSource |
 | Framework | **gogpu** | ✅ v0.56.5 | Graphics framework, windowing, compositor, native printing, ~128K LOC |
 | Graphics | **gg** | ✅ v0.52.14 | 2D graphics, 5-engine rasterizer, GPU acceleration, recording, ggcanvas, ~303K LOC |
-| Graphics | **g3d** | ✅ v0.1.14 | Pure Go 3D rendering — scene graph, PBR materials, forward renderer, ~16K LOC |
+| Graphics | **g3d** | ✅ v0.1.15 | Pure Go 3D rendering — scene graph, PBR materials, forward renderer, ~16K LOC |
 | Graphics | **gg-pdf** | ✅ v0.2.3 | PDF export backend for gg |
 | Graphics | **gg-svg** | ✅ v0.2.3 | SVG export backend for gg |
 | Application | **ui** | ✅ v0.1.59 | Enterprise GUI toolkit — 27 widgets, 4 design systems, Layer Tree compositor, ~248K LOC |
