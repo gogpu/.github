@@ -37,10 +37,10 @@ Inspired by [this discussion on r/golang](https://www.reddit.com/r/golang/commen
 |:-:|:--------|:---------------------------------------------------------------------|:-------:|:-----:|:------:|:---:|
 | | | ***Foundation*** | | | | |
 | 🧱 | **[gputypes](https://github.com/gogpu/gputypes)** | WebGPU types shared across the ecosystem (the webgpu.h types and members) | [![](https://img.shields.io/github/v/release/gogpu/gputypes?style=flat-square&label=)](https://github.com/gogpu/gputypes/releases) | [![](https://img.shields.io/github/stars/gogpu/gputypes?style=flat-square&label=)](https://github.com/gogpu/gputypes/stargazers) | [![](https://img.shields.io/github/issues/gogpu/gputypes?style=flat-square&label=)](https://github.com/gogpu/gputypes/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/gputypes?style=flat-square&label=)](https://github.com/gogpu/gputypes/pulls) |
-| 🧱 | **[naga](https://github.com/gogpu/naga)** | WGSL + GLSL (preview) → SPIR-V/MSL/GLSL/HLSL/DXIL shader compiler (~534K LOC) | [![](https://img.shields.io/github/v/release/gogpu/naga?style=flat-square&label=)](https://github.com/gogpu/naga/releases) | [![](https://img.shields.io/github/stars/gogpu/naga?style=flat-square&label=)](https://github.com/gogpu/naga/stargazers) | [![](https://img.shields.io/github/issues/gogpu/naga?style=flat-square&label=)](https://github.com/gogpu/naga/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/naga?style=flat-square&label=)](https://github.com/gogpu/naga/pulls) |
+| 🧱 | **[naga](https://github.com/gogpu/naga)** | WGSL, SPIR-V and GLSL (preview) → SPIR-V/MSL/GLSL/HLSL shader compiler; DXIL experimental (~534K LOC) | [![](https://img.shields.io/github/v/release/gogpu/naga?style=flat-square&label=)](https://github.com/gogpu/naga/releases) | [![](https://img.shields.io/github/stars/gogpu/naga?style=flat-square&label=)](https://github.com/gogpu/naga/stargazers) | [![](https://img.shields.io/github/issues/gogpu/naga?style=flat-square&label=)](https://github.com/gogpu/naga/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/naga?style=flat-square&label=)](https://github.com/gogpu/naga/pulls) |
 | | | ***GPU Core*** | | | | |
-| ⚙️ | **[wgpu](https://github.com/gogpu/wgpu)** | Unified Go WebGPU — Pure Go + Rust FFI + Browser (Vulkan/Metal/DX12/GLES/Software, ~403K LOC) | [![](https://img.shields.io/github/v/release/gogpu/wgpu?style=flat-square&label=)](https://github.com/gogpu/wgpu/releases) | [![](https://img.shields.io/github/stars/gogpu/wgpu?style=flat-square&label=)](https://github.com/gogpu/wgpu/stargazers) | [![](https://img.shields.io/github/issues/gogpu/wgpu?style=flat-square&label=)](https://github.com/gogpu/wgpu/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/wgpu?style=flat-square&label=)](https://github.com/gogpu/wgpu/pulls) |
-| ⚙️ | **[gpucontext](https://github.com/gogpu/gpucontext)** | Shared interfaces (DeviceProvider, EventSource) | [![](https://img.shields.io/github/v/release/gogpu/gpucontext?style=flat-square&label=)](https://github.com/gogpu/gpucontext/releases) | [![](https://img.shields.io/github/stars/gogpu/gpucontext?style=flat-square&label=)](https://github.com/gogpu/gpucontext/stargazers) | [![](https://img.shields.io/github/issues/gogpu/gpucontext?style=flat-square&label=)](https://github.com/gogpu/gpucontext/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/gpucontext?style=flat-square&label=)](https://github.com/gogpu/gpucontext/pulls) |
+| ⚙️ | **[wgpu](https://github.com/gogpu/wgpu)** | Unified Go WebGPU — Pure Go + Rust FFI + Browser (Vulkan/Metal/DX12/GLES/Software, ~404K LOC) | [![](https://img.shields.io/github/v/release/gogpu/wgpu?style=flat-square&label=)](https://github.com/gogpu/wgpu/releases) | [![](https://img.shields.io/github/stars/gogpu/wgpu?style=flat-square&label=)](https://github.com/gogpu/wgpu/stargazers) | [![](https://img.shields.io/github/issues/gogpu/wgpu?style=flat-square&label=)](https://github.com/gogpu/wgpu/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/wgpu?style=flat-square&label=)](https://github.com/gogpu/wgpu/pulls) |
+| ⚙️ | **[gpucontext](https://github.com/gogpu/gpucontext)** | Shared interfaces (DeviceProvider, PlatformProvider, EventSource, SurfaceCompositor, DamageReporter) | [![](https://img.shields.io/github/v/release/gogpu/gpucontext?style=flat-square&label=)](https://github.com/gogpu/gpucontext/releases) | [![](https://img.shields.io/github/stars/gogpu/gpucontext?style=flat-square&label=)](https://github.com/gogpu/gpucontext/stargazers) | [![](https://img.shields.io/github/issues/gogpu/gpucontext?style=flat-square&label=)](https://github.com/gogpu/gpucontext/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/gpucontext?style=flat-square&label=)](https://github.com/gogpu/gpucontext/pulls) |
 | ⚙️ | **[galloc](https://github.com/gogpu/galloc)** | O(1) offset allocator for GPU memory sub-allocation (~2.6K LOC) | [![](https://img.shields.io/github/v/release/gogpu/galloc?style=flat-square&label=)](https://github.com/gogpu/galloc/releases) | [![](https://img.shields.io/github/stars/gogpu/galloc?style=flat-square&label=)](https://github.com/gogpu/galloc/stargazers) | [![](https://img.shields.io/github/issues/gogpu/galloc?style=flat-square&label=)](https://github.com/gogpu/galloc/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/galloc?style=flat-square&label=)](https://github.com/gogpu/galloc/pulls) |
 | | | ***Framework*** | | | | |
 | 🖥️ | **[gogpu](https://github.com/gogpu/gogpu)** | Graphics framework, windowing, compositor (ADR-067, ~128K LOC) | [![](https://img.shields.io/github/v/release/gogpu/gogpu?style=flat-square&label=)](https://github.com/gogpu/gogpu/releases) | [![](https://img.shields.io/github/stars/gogpu/gogpu?style=flat-square&label=)](https://github.com/gogpu/gogpu/stargazers) | [![](https://img.shields.io/github/issues/gogpu/gogpu?style=flat-square&label=)](https://github.com/gogpu/gogpu/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/gogpu?style=flat-square&label=)](https://github.com/gogpu/gogpu/pulls) |
@@ -50,13 +50,13 @@ Inspired by [this discussion on r/golang](https://www.reddit.com/r/golang/commen
 | 🎨 | **[gg-pdf](https://github.com/gogpu/gg-pdf)** | PDF export backend for gg recording | [![](https://img.shields.io/github/v/release/gogpu/gg-pdf?style=flat-square&label=)](https://github.com/gogpu/gg-pdf/releases) | [![](https://img.shields.io/github/stars/gogpu/gg-pdf?style=flat-square&label=)](https://github.com/gogpu/gg-pdf/stargazers) | [![](https://img.shields.io/github/issues/gogpu/gg-pdf?style=flat-square&label=)](https://github.com/gogpu/gg-pdf/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/gg-pdf?style=flat-square&label=)](https://github.com/gogpu/gg-pdf/pulls) |
 | 🎨 | **[gg-svg](https://github.com/gogpu/gg-svg)** | SVG export backend for gg recording | [![](https://img.shields.io/github/v/release/gogpu/gg-svg?style=flat-square&label=)](https://github.com/gogpu/gg-svg/releases) | [![](https://img.shields.io/github/stars/gogpu/gg-svg?style=flat-square&label=)](https://github.com/gogpu/gg-svg/stargazers) | [![](https://img.shields.io/github/issues/gogpu/gg-svg?style=flat-square&label=)](https://github.com/gogpu/gg-svg/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/gg-svg?style=flat-square&label=)](https://github.com/gogpu/gg-svg/pulls) |
 | | | ***Application*** | | | | |
-| 📱 | **[ui](https://github.com/gogpu/ui)** | Enterprise GUI toolkit (27 widgets, 4 design systems, Layer Tree compositor, ~248K LOC) | [![](https://img.shields.io/github/v/release/gogpu/ui?style=flat-square&label=)](https://github.com/gogpu/ui/releases) | [![](https://img.shields.io/github/stars/gogpu/ui?style=flat-square&label=)](https://github.com/gogpu/ui/stargazers) | [![](https://img.shields.io/github/issues/gogpu/ui?style=flat-square&label=)](https://github.com/gogpu/ui/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/ui?style=flat-square&label=)](https://github.com/gogpu/ui/pulls) |
+| 📱 | **[ui](https://github.com/gogpu/ui)** | Enterprise GUI toolkit (27 widgets, 4 design systems, Layer Tree compositor, ~250K LOC) | [![](https://img.shields.io/github/v/release/gogpu/ui?style=flat-square&label=)](https://github.com/gogpu/ui/releases) | [![](https://img.shields.io/github/stars/gogpu/ui?style=flat-square&label=)](https://github.com/gogpu/ui/stargazers) | [![](https://img.shields.io/github/issues/gogpu/ui?style=flat-square&label=)](https://github.com/gogpu/ui/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/ui?style=flat-square&label=)](https://github.com/gogpu/ui/pulls) |
 | 📱 | **[editor](https://github.com/gogpu/editor)** | Text/Code editor widget — GPU-accelerated, embeddable (like Monaco) | [![](https://img.shields.io/badge/-early_dev-orange?style=flat-square)](https://github.com/gogpu/editor) | [![](https://img.shields.io/github/stars/gogpu/editor?style=flat-square&label=)](https://github.com/gogpu/editor/stargazers) | [![](https://img.shields.io/github/issues/gogpu/editor?style=flat-square&label=)](https://github.com/gogpu/editor/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/editor?style=flat-square&label=)](https://github.com/gogpu/editor/pulls) |
 | | | ***Platform Services*** | | | | |
-| 🔧 | **[systray](https://github.com/gogpu/systray)** | Pure Go system tray (Win32/macOS/Linux, zero CGO, ~14.3K LOC) | [![](https://img.shields.io/github/v/release/gogpu/systray?style=flat-square&label=)](https://github.com/gogpu/systray/releases) | [![](https://img.shields.io/github/stars/gogpu/systray?style=flat-square&label=)](https://github.com/gogpu/systray/stargazers) | [![](https://img.shields.io/github/issues/gogpu/systray?style=flat-square&label=)](https://github.com/gogpu/systray/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/systray?style=flat-square&label=)](https://github.com/gogpu/systray/pulls) |
+| 🔧 | **[systray](https://github.com/gogpu/systray)** | Pure Go system tray (Win32/macOS/Linux, zero CGO, ~15.4K LOC) | [![](https://img.shields.io/github/v/release/gogpu/systray?style=flat-square&label=)](https://github.com/gogpu/systray/releases) | [![](https://img.shields.io/github/stars/gogpu/systray?style=flat-square&label=)](https://github.com/gogpu/systray/stargazers) | [![](https://img.shields.io/github/issues/gogpu/systray?style=flat-square&label=)](https://github.com/gogpu/systray/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/systray?style=flat-square&label=)](https://github.com/gogpu/systray/pulls) |
 | 🔧 | **[audio](https://github.com/gogpu/audio)** | Pure Go audio engine (WASAPI driver, WAV, Mixer; zero CGO) | [![](https://img.shields.io/github/v/release/gogpu/audio?style=flat-square&label=)](https://github.com/gogpu/audio/releases) | [![](https://img.shields.io/github/stars/gogpu/audio?style=flat-square&label=)](https://github.com/gogpu/audio/stargazers) | [![](https://img.shields.io/github/issues/gogpu/audio?style=flat-square&label=)](https://github.com/gogpu/audio/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/audio?style=flat-square&label=)](https://github.com/gogpu/audio/pulls) |
 | 🔧 | **[compose](https://github.com/gogpu/compose)** | Multi-process composition (Unix socket IPC, LZ4, ~10K LOC) | [![](https://img.shields.io/github/v/release/gogpu/compose?style=flat-square&label=)](https://github.com/gogpu/compose/releases) | [![](https://img.shields.io/github/stars/gogpu/compose?style=flat-square&label=)](https://github.com/gogpu/compose/stargazers) | [![](https://img.shields.io/github/issues/gogpu/compose?style=flat-square&label=)](https://github.com/gogpu/compose/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/compose?style=flat-square&label=)](https://github.com/gogpu/compose/pulls) |
-| 🎮 | **[gamepad](https://github.com/gogpu/gamepad)** | Pure Go gamepad/joystick input — XInput, evdev, IOKit, W3C | [![](https://img.shields.io/badge/-early_dev-orange?style=flat-square)](https://github.com/gogpu/gamepad) | [![](https://img.shields.io/github/stars/gogpu/gamepad?style=flat-square&label=)](https://github.com/gogpu/gamepad/stargazers) | [![](https://img.shields.io/github/issues/gogpu/gamepad?style=flat-square&label=)](https://github.com/gogpu/gamepad/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/gamepad?style=flat-square&label=)](https://github.com/gogpu/gamepad/pulls) |
+| 🎮 | **[gamepad](https://github.com/gogpu/gamepad)** | Pure Go gamepad/joystick input — not yet functional (XInput, evdev, IOKit, W3C Gamepad API planned) | [![](https://img.shields.io/badge/-early_dev-orange?style=flat-square)](https://github.com/gogpu/gamepad) | [![](https://img.shields.io/github/stars/gogpu/gamepad?style=flat-square&label=)](https://github.com/gogpu/gamepad/stargazers) | [![](https://img.shields.io/github/issues/gogpu/gamepad?style=flat-square&label=)](https://github.com/gogpu/gamepad/issues) | [![](https://img.shields.io/github/issues-pr/gogpu/gamepad?style=flat-square&label=)](https://github.com/gogpu/gamepad/pulls) |
 
 **Pure Go** | Zero CGO | Cross-platform
 
@@ -80,7 +80,8 @@ Inspired by [this discussion on r/golang](https://www.reddit.com/r/golang/commen
 │  gogpu/systray   gogpu/audio   gogpu/gamepad (🚧)           │
 ├─────────────────────────────────────────────────────────────┤
 │    gogpu/gpucontext (Shared Interfaces)                     │
-│ DeviceProvider, SurfaceCompositor, DamageSource, EventSource│
+│ DeviceProvider, SurfaceCompositor, EventSource,             │
+│ DamageReporter, PlatformProvider                            │
 ├─────────────────────────────────────────────────────────────┤
 │    gogpu/gputypes (WebGPU Types, webgpu.h members)          │
 │       TextureFormat, BufferUsage, PresentMode, etc.         │
@@ -218,7 +219,7 @@ We haven't had time to write comprehensive tutorials yet — we've been focused 
 
 ### Community Tutorials
 
-🇨🇿 **Pavel Tišnovský** ([root.cz](https://www.root.cz) — Czech Republic's leading tech portal) wrote two in-depth tutorials covering the `gg` 2D graphics library with 54 working [examples](https://github.com/tisnik/go-root):
+🇨🇿 **Pavel Tišnovský** ([root.cz](https://www.root.cz) — Czech Republic's leading tech portal) wrote three in-depth tutorials on GoGPU — the `gg` 2D graphics library and building GUI applications — with 54 working [examples](https://github.com/tisnik/go-root):
 
 1. [Creating 2D/3D Graphics and Animations in Go with GoGPU](https://www.root.cz/clanky/tvorba-2d-i-3d-grafiky-a-animaci-v-go-s-vyuzitim-projektu-gogpu/) — 49 min read. Paths, Bézier curves, transforms, text, animations.
 2. [GoGPU Part 2: Gradients, SVG & PDF Export](https://www.root.cz/clanky/tvorba-2d-i-3d-grafiky-a-animaci-v-go-s-vyuzitim-projektu-gogpu-2-cast/) — 39 min read. Gradients, vector export, GUI integration.
@@ -244,26 +245,26 @@ More on the [GoGPU organization page on Dev.to](https://dev.to/gogpu).
 
 ## Status
 
-All modules require **Go 1.27 or newer** — the ecosystem moved to Go 1.27 in December 2026: every `go.mod` declares `go 1.27.0` and the CI matrix reads the floor from it.
+The ecosystem modules declare **Go 1.27 or newer** — the move landed in December 2026: every released module except galloc and compose declares Go 1.27 (`go 1.27.0`; gputypes v0.9.3 declares `go 1.27`). galloc (v0.2.1) and compose (v0.2.0) still declare `go 1.25` and move on their next release; gamepad has no Go module yet.
 
 | Layer | Component | Status | Description |
 |:------|:----------|:------:|:------------|
 | Foundation | **gputypes** | ✅ v0.9.3 | WebGPU types shared across the ecosystem (the webgpu.h types and members) |
-| Foundation | **naga** | ✅ v0.22.11 | WGSL and GLSL (preview) → SPIR-V, MSL, GLSL, HLSL + DXIL shader compiler, ~534K LOC |
-| GPU Core | **wgpu** | ✅ v0.35.14 | Triple-backend: Pure Go (Vulkan/Metal/DX12/GLES/Software), Rust FFI, Browser WASM; three public packages (root, thin `hal`, `wgputest`); adapter enumeration and hardware identity (UUID/PCI/LUID), ~403K LOC |
+| Foundation | **naga** | ✅ v0.22.11 | WGSL, SPIR-V and GLSL (preview) → SPIR-V, MSL, GLSL, HLSL shader compiler (DXIL experimental), ~534K LOC |
+| GPU Core | **wgpu** | ✅ v0.35.14 | Triple-backend: Pure Go (Vulkan/Metal/DX12/GLES/Software), Rust FFI, Browser WASM; three public packages (root, thin `hal`, `wgputest`); adapter enumeration and hardware identity (UUID/PCI/LUID), ~404K LOC |
 | GPU Core | **galloc** | ✅ v0.2.1 | O(1) offset allocator (TLSF-inspired, 256 bins, zero heap allocs) |
-| GPU Core | **gpucontext** | ✅ v0.32.3 | Shared interfaces — DeviceProvider, SurfaceCompositor, DamageSource |
+| GPU Core | **gpucontext** | ✅ v0.32.3 | Shared interfaces — DeviceProvider, PlatformProvider, EventSource, SurfaceCompositor, DamageReporter |
 | Framework | **gogpu** | ✅ v0.56.5 | Graphics framework, windowing, compositor, native printing, ~128K LOC |
 | Graphics | **gg** | ✅ v0.52.14 | 2D graphics, 5-engine rasterizer, GPU acceleration, recording, ggcanvas, ~303K LOC |
 | Graphics | **g3d** | ✅ v0.1.15 | Pure Go 3D rendering — scene graph, PBR materials, forward renderer, ~16K LOC |
 | Graphics | **gg-pdf** | ✅ v0.2.3 | PDF export backend for gg |
 | Graphics | **gg-svg** | ✅ v0.2.3 | SVG export backend for gg |
-| Application | **ui** | ✅ v0.1.59 | Enterprise GUI toolkit — 27 widgets, 4 design systems, Layer Tree compositor, ~248K LOC |
+| Application | **ui** | ✅ v0.1.59 | Enterprise GUI toolkit — 27 widgets, 4 design systems, Layer Tree compositor, ~250K LOC |
 | Application | **editor** | 🚧 Early dev | Text/Code editor widget — GPU-accelerated, embeddable (like Monaco) |
-| Platform | **systray** | ✅ v0.4.3 | System tray — Win32/macOS/Linux, dark mode, notifications, ~14.3K LOC |
+| Platform | **systray** | ✅ v0.4.3 | System tray — Win32/macOS/Linux, dark mode, notifications, ~15.4K LOC |
 | Platform | **audio** | ✅ v0.1.1 | Pure Go audio engine — WASAPI driver, WAV decoder, Mixer |
 | Platform | **compose** | ✅ v0.2.0 | Multi-process composition — Unix socket transport, LZ4, pull-based flow, ~10K LOC |
-| Platform | **gamepad** | 🚧 Early dev | Pure Go gamepad/joystick input — XInput, evdev, IOKit, W3C Gamepad API |
+| Platform | **gamepad** | 🚧 Early dev | Pure Go gamepad/joystick input — not yet functional; XInput, evdev, IOKit, W3C Gamepad API planned |
 
 ### Platforms
 
@@ -275,7 +276,9 @@ All modules require **Go 1.27 or newer** — the ecosystem moved to Go 1.27 in D
 | Linux (Wayland) | ✅ | — | — | ✅ | ✅ | ✅ | — |
 | **Browser/WASM** | — | — | — | — | — | — | ✅ |
 
-See individual project ROADMAP.md files for detailed roadmaps.
+Android/arm64 is in preview (Vulkan); iOS is untested. On macOS, Vulkan is opt-in through MoltenVK (`-tags wgpu_moltenvk`) and not run in CI.
+
+See each project's ROADMAP.md, where it exists, for detailed roadmaps.
 
 ---
 
