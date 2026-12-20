@@ -258,7 +258,7 @@ All modules require **Go 1.27 or newer** — the ecosystem moved to Go 1.27 in D
 | Graphics | **g3d** | ✅ v0.1.14 | Pure Go 3D rendering — scene graph, PBR materials, forward renderer, ~16K LOC |
 | Graphics | **gg-pdf** | ✅ v0.2.3 | PDF export backend for gg |
 | Graphics | **gg-svg** | ✅ v0.2.3 | SVG export backend for gg |
-| Application | **ui** | ✅ v0.1.58 | Enterprise GUI toolkit — 27 widgets, 4 design systems, Layer Tree compositor, ~248K LOC |
+| Application | **ui** | ✅ v0.1.59 | Enterprise GUI toolkit — 27 widgets, 4 design systems, Layer Tree compositor, ~248K LOC |
 | Application | **editor** | 🚧 Early dev | Text/Code editor widget — GPU-accelerated, embeddable (like Monaco) |
 | Platform | **systray** | ✅ v0.4.3 | System tray — Win32/macOS/Linux, dark mode, notifications, ~14.3K LOC |
 | Platform | **audio** | ✅ v0.1.1 | Pure Go audio engine — WASAPI driver, WAV decoder, Mixer |
