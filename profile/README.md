@@ -260,7 +260,7 @@ All modules require **Go 1.27 or newer** — the ecosystem moved to Go 1.27 in D
 | Graphics | **gg-svg** | ✅ v0.2.3 | SVG export backend for gg |
 | Application | **ui** | ✅ v0.1.58 | Enterprise GUI toolkit — 27 widgets, 4 design systems, Layer Tree compositor, ~248K LOC |
 | Application | **editor** | 🚧 Early dev | Text/Code editor widget — GPU-accelerated, embeddable (like Monaco) |
-| Platform | **systray** | ✅ v0.4.2 | System tray — Win32/macOS/Linux, dark mode, notifications, ~14.3K LOC |
+| Platform | **systray** | ✅ v0.4.3 | System tray — Win32/macOS/Linux, dark mode, notifications, ~14.3K LOC |
 | Platform | **audio** | ✅ v0.1.1 | Pure Go audio engine — WASAPI driver, WAV decoder, Mixer |
 | Platform | **compose** | ✅ v0.2.0 | Multi-process composition — Unix socket transport, LZ4, pull-based flow, ~10K LOC |
 | Platform | **gamepad** | 🚧 Early dev | Pure Go gamepad/joystick input — XInput, evdev, IOKit, W3C Gamepad API |
