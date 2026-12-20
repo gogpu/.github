@@ -195,6 +195,18 @@ func main() {
 
 ---
 
+## Built with GoGPU
+
+Real applications built by others on the GoGPU stack.
+
+- **[Lens](https://github.com/Pairti-Pty-Ltd/lens)** — a project-based Markdown editor for Git projects on macOS,
+  written in Go and drawn with GoGPU (ui, gg, wgpu, gogpu). [Pairti Pty Ltd](https://pairti.com.au) ships it under
+  the MIT licence as a signed, notarised Homebrew cask, with Typst PDF preview and export, Pandoc Word export, a
+  built-in terminal, Git history, and a local MCP connection for agents; browser hosting via WebAssembly is in
+  progress. Its [website](https://lens.pairti.com.au/) thanks the people behind GoGPU.
+
+---
+
 ## Tutorials & Articles
 
 We haven't had time to write comprehensive tutorials yet — we've been focused on building the ecosystem itself. But the community has started filling that gap:
