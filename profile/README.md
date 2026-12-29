@@ -196,6 +196,8 @@ func main() {
 
 **[Viridarius](https://github.com/viridarius)** — pure Go parsing runtimes from the same developers: incremental, tree-sitter-compatible parsing for Go tools, zero CGO. Its first runtime, [`treesitter`](https://github.com/viridarius/treesitter), is in early development; the API is not published yet.
 
+**[Aerobasis](https://github.com/aerobasis)** — the Aero Browser Project from the same developers: an enterprise-grade web browser built from scratch in pure Go — own JS engine, own renderer, headless-by-design, zero CGO — in early development, with its UI shell built on GoGPU for GPU-accelerated rendering.
+
 ---
 
 ## Built with GoGPU
